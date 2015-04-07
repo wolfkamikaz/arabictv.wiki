@@ -1,0 +1,710 @@
+#EXTM3U
+
+#EXTINF:-1, [COLOR yellow]Updated 31/03/15 @ 20:26 [/COLOR]  
+plugin://plugin.video.youtube/?action=play_video&videoid=eMduu81gNgM
+#EXTINF:-1, [COLOR green] --Arabic Live Tv--[/COLOR]  
+plugin://plugin.video.youtube/?action=play_video&videoid=eMduu81gNgM
+#EXTINF:-1, [COLOR red] --Links will go down. Please note that it will take time to update--[/COLOR]
+plugin://plugin.video.youtube/?action=play_video&videoid=eMduu81gNgM
+#EXTINF:-1, [COLOR red] --Please contact me at the husham.com website--[/COLOR]
+plugin://plugin.video.youtube/?action=play_video&videoid=eMduu81gNgM
+#EXTINF:-1, [COLOR yellow]Please donate to husham.com for more content[/COLOR]
+http://www.youtube.com/user/hmemar22
+
+
+#EXTINF:-1, Bein 1
+rtmp://94.102.49.207/iguide playpath=ggd49g0sfyhu6mj swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30811&autoplay=true token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 2
+rtmp://89.248.172.95/iguide playpath=436y4f7zhxnaiin swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30812&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 3
+rtmp://94.102.49.207/iguide playpath=j7sit90urz5t7al swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30813&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 4
+rtmp://94.102.49.207/iguide playpath=v2xmzxari1yar79 swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30814&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 5
+rtmp://94.102.49.207/iguide playpath=7x7mk11j8hypr5q swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30815&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 6
+rtmp://94.102.49.207/iguide playpath=0njbgowtk7l869j swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30816&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 7
+rtmp://94.102.63.54/iguide playpath=l2spvpk7c52r19u swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30817&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 8
+rtmp://94.102.49.207/iguide playpath=1iidrbrp7qme8w9 swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30818&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 9
+rtmp://93.174.93.230/iguide playpath=gewt94kh67md0tb swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30819&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 10
+rtmp://94.102.63.54/iguide playpath=9mqhnd009jmdx9g swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_simon.php?width=650&height=450&channel=30820&autoplay=true  token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 11
+rtmp://89.248.169.48:1935/iguide/00b6jg0vkc984ee?lx8byomxs434xh5?frfv4gaulgbu0ig?7ggyzll6lv6pbya?hlcl1vpqwin3st1?ruwrr14dee9i2x3?o8dabdwketac53c?sighaniivpikwlo?kcei6bxb8npfsae?6plgubv4cwqh094?eb0gt1jm5gno6yz?6plg swfUrl=http://www.iguide.to/player/secure_player_iguide_embed_token.swf pageUrl=http://www.iguide.to/embedplayer_new.php?width=650&height=400&channel=30005&autoplay=true token=#ed%h0#w18623jsda6523IDGD
+
+#EXTINF:-1, Bein 12
+rtmp://195.154.253.203:80/liverepeater playpath=302412 swfUrl=http://cdn.goodcast.co/players.swf pageUrl=http://goodcast.co/stream.php?id=302412&width=650&height=450&stretching=uniform  token=#ed%h0#w18623jsda6523IDGD
+
+
+#EXTINF:-1,OSN movies action 
+http://185.27.237.105:8082/TV0025
+#EXTINF:-1,OSN movies hd
+http://185.27.237.105:8082/TV0023
+#EXTINF:-1,OSN YAHALA hd 1
+http://185.27.237.105:8082/TV0064
+#EXTINF:-1,OSN star movies hd
+http://185.27.237.105:8082/TV0051
+#EXTINF:-1,OSN movie drama
+http://185.27.237.105:8082/TV0022
+#EXTINF:-1,OSN movies hd 2
+http://185.27.237.105:8082/TV0024
+#EXTINF:-1,OSN comedy
+http://185.27.237.105:8082/TV0021
+#EXTINF:-1,OSN 2 Film
+http://185.27.237.105:8082/TV0062
+#EXTINF:-1,OSN 2 Film
+http://185.27.237.105:8082/TV0062? gtoken 5bd6536167620b366fbc3d7515e1c9735519195fb36899fc4ae844dcee953ef5 =
+#EXTINF:-1,OSN YAHALA hd 2
+http://185.27.237.105:8082/TV0065
+#EXTINF:-1,OSN first HD
+http://185.27.237.105:8082/TV0063? gtoken 5bd6536167620b366fbc3d7515e1c9735519195fb36899fc4ae844dcee953ef5 =
+#EXTINF:-1,star OSN
+http://185.27.237.105:8082/TV0056
+#EXTINF:-1,OSN more 
+http://185.27.237.105:8082/TV0084
+#EXTINF:-1,MGM 
+http://185.27.237.105:8082/TV0050
+#EXTINF:-1,OSN Kids
+http://185.27.237.105:8082/TV0053
+
+#EXTINF:-1,Dubai Racing (UAE)
+http://cdnehlsdubairacing2.endavomedia.com/smil:dmilivedubairacing2.smil/playlist.m3u8
+#EXTINF:-1,Dubai Sports 3
+http://cdnehlsdubaisports3.endavomedia.com/smil:dmilivedubaisports3.smil/BratuMarian.m3u8
+#EXTINF:-1,Kuwait TV / KTV Sports Extra
+rtmp://91.140.238.7/rtmplive/rtpencoder/sportextra.sdp
+#EXTINF:-1,KTV Sport Plus
+rtmp://91.140.238.7/rtmplive/rtpencoder/sportplus.sdp
+
+
+
+
+#EXTINF:-1,Mbc 1 - Linke 1
+rtmp://www.teledunet.com:1935/live?idu=tibaamer123456_71009643600/mbc_1
+
+#EXTINF:-1,MBC 1 - Link 2
+rtmp://167.114.101.234:1935/linkiptv?idu=ahmed_user2/mbc_1
+
+#EXTINF:-1,MBC 1 Link 3 (Link not stable )
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbc1 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbc1&width=600&height=400 
+
+#EXTINF:-1,Mbc 2 - Linke 1
+http://63.237.48.3/ios/MBC2/MBC2.m3u8
+
+#EXTINF:-1,MBC 2 - Linke 2
+rtmp://live-f01.vustream.net/live/livestream
+
+#EXTINF:-1,MBC 2 - Link 3 ( Link not stable )
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbc2 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbc2&width=600&height=400 
+
+#EXTINF:-1,Mbc masr - Link down
+#
+
+#EXTINF:-1,MBC 2 
+rtmp://live-f01.vustream.net/live/livestream
+
+#EXTINF:-1,MBC 3
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbc3 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbc3&width=600&height=400 
+
+#EXTINF:-1,Mbc4 - Link 1
+http://63.237.48.23/ios/MBC_4/MBC_4.m3u8http://63.237.48.23/ios/MBC_4/MBC_4.m3u8
+#EXTINF:-1,mbc4 - Link 2
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbc4 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbc4&width=600&height=400 
+
+#EXTINF:-1,MBC MAX
+http://63.237.48.23/ios/MBC_MAX/MBC_MAX.m3u8
+
+#EXTINF:-1,MBC Max
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbcmax swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbcmax&width=600&height=400 
+
+#EXTINF:-1,MBC Action HD
+rtmp://167.114.101.234:1935/linkiptv?idu=ahmed_user2/mbc_action
+#EXTINF:-1,MBC Action
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbcaction swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbcaction&width=600&height=400 
+
+#EXTINF:-1,mbc drama
+rtmp://www.teledunet.com:1935/live?idu=tibaamer123456_71009643600/mbc_drama
+#EXTINF:-1,MBC Drama
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbcdrama swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbcdrama&width=600&height=400 
+#EXTINF:-1,MBC Bollywood
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_mbcbw swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_mbcbw&width=600&height=400 
+
+
+
+#EXTINF:-1,art aflam 1
+rtmp://37.59.17.92:1935/live?idu=elelamy_65540608920/art_aflam_1
+#EXTINF:-1, ART Aflam 1
+rtmp://web.iptv-planet.com:1937/live2 playpath=artaflam1 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=artaflam1&width=600&height=400 
+
+#EXTINF:-1,ART aflam 2
+rtmp://37.59.17.92:1935/live?idu=elelamy_65540608920/art_aflam_2
+#EXTINF:-1, ART Aflam 2
+rtmp://web.iptv-planet.com:1937/live2 playpath=artaflam2 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=artaflam2&width=600&height=400 
+
+#EXTINF:-1,ART hekayat
+rtmp://37.59.17.92:1935/live?idu=elelamy_65540608920/art_hekayat
+#EXTINF:-1,ART hekayat
+rtmp://web.iptv-planet.com:1936/live2 playpath=Hi_ALhayat swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=Hi_ALhayat&width=600&height=400
+
+#EXTINF:-1,ART hekayat 2
+rtmp://37.59.17.92:1935/live?idu=elelamy_65540608920/art_hekayat_2
+
+#EXTINF:-1,Alhayat Cinema
+rtmp://web.iptv-planet.com:1937/live2 playpathHi_AlHayatCinema swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_AlHayatCinema&width=600&height=400
+
+#EXTINF:-1,algeria 3
+rtmp://web.iptv-planet.com:1937/live2 playpath=Hi_TVA3 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=Hi_TVA3&width=600&height=400 
+
+#EXTINF:-1,CBC
+rtmp://web.iptv-planet.com:1937/live2 playpath=cbc swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=cbc&width=600&height=400
+
+#EXTINF:-1,Fox Movies
+rtmp://web.iptv-planet.com:1937/live2 playpath=fm swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=fm&width=600&height=400
+
+#EXTINF:-1,Hanibal
+rtmp://web.iptv-planet.com:1937/live2 playpath=h swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=h&width=600&height=400
+
+#EXTINF:-1,iqraa
+rtmp://web.iptv-planet.com:1937/live2 playpath=iqraa swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=iqraa&width=600&height=400
+
+#EXTINF:-1,LBC
+rtmp://web.iptv-planet.com:1937/live2 playpath=lbc swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=lbc&width=600&height=400
+
+#EXTINF:-1, Cairo Drama
+rtmp://web.iptv-planet.com:1937/live2 playpath=cd swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=cd&width=600&height=400 
+
+#EXTINF:-1,nessma
+rtmp://web.iptv-planet.com:1937/live2 playpath=n swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=n&width=600&height=400
+
+#EXTINF:-1,toyour ljana
+rtmp://web.iptv-planet.com:1937/live2 playpath=toyouraljanna swfUrl=http://iptv-planet.com/swfs/player.swf  pageUrl=http://iptv-planet.com/embed.php?id=toyouraljanna&width=600&height=400
+
+#EXTINF:-1,Tunisia Nationale 1
+rtmp://web.iptv-planet.com:1937/live2 playpath=t1 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=t1&width=600&height=400 
+
+#EXTINF:-1,Tunisia Nationale 1
+rtmp://web.iptv-planet.com:1937/live2 playpath=t2 swfUrl=http://iptv-planet.com/swfs/player.swf pageUrl=http://iptv-planet.com/embed.php?id=t2&width=600&height=400 
+
+
+#EXTINF:-1, ===========Visit Husham.com=======================
+http://www.youtube.com/user/hmemar22[COLOR red]link_down[/COLOR]
+#EXTINF:-1, ===========Visit Husham.com=======================
+http://www.youtube.com/user/hmemar22
+
+#EXTINF:-1,2M 
+http://origin2.live.web.tv.streamprovider.net/streams/a75793f45c54c78f66331bf9dda98222/index.m3u8
+#EXTINF:-1,Al Hayat 2
+http://media.islamexplained.com:1935/live/ngrp:ahusa.stream_all/BratuMarian.m3u8
+#EXTINF:-1,Al Ikhbaria syria
+http://82.137.248.16:1935/Snews/SnewsLive3/BratuMarian.m3u8
+#EXTINF:-1,Al Kawthar
+http://live.pgmedia.ir:1935/live-35895787/alkosar-1024.sdp/BratuMarian.m3u8?DVR
+#EXTINF:-1,Al Kout
+rtmp://66.23.237.233:1935/alkout/alkout
+#EXTINF:-1,Al Maaref
+http://almaareftv.com:1935/live/1/BratuMarian.m3u8
+
+#EXTINF:-1,Al sahraa2 - [COLOR red]link_down[/COLOR]
+#
+#EXTINF:-1,Al Sumaria (Iraq)
+http://livestreaming2.itworkscdn.net/sumarialive/smil:sumariamob.smil/playlist.m3u8
+#EXTINF:-1,???? ??????
+http://188.247.93.26:1935/live/aldyar.stream_360p/playlist.m3u8
+#EXTINF:-1,Iraqi songs ????? ??????
+rtmp://extondemand.livestream.com/ondemand playpath=trans/dv03/mogulus-user-files/chiraqsongs/2008/04/20/fa9f2ffe-4197-44ed-8f89-7325d58d26b1 swfUrl=http://cdn.livestream.com/chromelessPlayer/v21/playerapi.swf?autoPlay=true&jsEnabled=false pageUrl=http://watchfomny.tv/Video/Arabic/Iraq-songs/Iraq-songs.htm
+#EXTINF:-1,Iraqi Music
+http://edge20.magictvbox.com/live/al_qithara_tv/index.m3u8
+#EXTINF:-1,Almarga iraq songs ????? ???? ????? ??????
+rtmp://extondemand.livestream.com/ondemand playpath=trans/dv02/mogulus-user-files/chiraqtopsong/2010/01/28/7f1bac2d-988a-4d56-87c5-f6d35c13fe9e swfUrl=http://cdn.livestream.com/chromelessPlayer/v21/playerapi.swf?autoPlay=true&jsEnabled=false pageUrl=http://watchfomny.tv/Video/Arabic/Iraq-songs/Iraq-music-2.htm
+#EXTINF:-1,???? ??????? ??????
+rtmp://extondemand.livestream.com/ondemand playpath=trans/dv01/mogulus-user-files/chiraqistheater/2008/11/16/a60f780d-8547-4948-aa56-ec895b06d019 swfUrl=http://cdn.livestream.com/chromelessPlayer/v21/playerapi.swf?autoPlay=true&jsEnabled=false pageUrl=http://watchfomny.tv/Video/Arabic/02/Iraqis-theater/Iraqis-theater.htm 
+#EXTINF:-1,kathem Alsahir ??????? ???? ??????
+rtmp://extondemand.livestream.com/ondemand playpath=trans/dv04/mogulus-user-files/chkathem/2010/04/11/3dcf6c62-0a64-4983-9f29-cdcab5c45851 swfUrl=http://cdn.livestream.com/chromelessPlayer/v21/playerapi.swf?autoPlay=true&jsEnabled=false pageUrl=http://watchfomny.tv/Video/Arabic/kathem-Alsahir/kathem-Alsahir.htm
+#EXTINF:-1,Alqithara
+http://upmv09-ntt-upmv.ustream.tv/0/1/58/58347/58347300/1_4365778_58347300.flv?e=1428405859&h=805ae55387a1382c3631c25a995eff49&tracking=8763ef_57_1_0_0
+
+#EXTINF:-1,Al yawm
+http://live.paltoday.tv:1935/paltv/live/gmswf.m3u8
+#EXTINF:-1,Alarabiya
+http://livestream5.alarabiya.tv/i/live_1@141854/index_1_av-b.m3u8?sd=10&rebase=on
+#EXTINF:-1,Albadawiyah
+http://94.127.209.149:8080/albadawiyah-800-hdsx/playlist.m3u8
+#EXTINF:-1,Albadawiyahtv
+http://94.127.209.149:8080/edhakx/playlist.m3u8?DVR
+#EXTINF:-1,Albaghdadia
+http://albaghdadiahls-i.akamaihd.net/hls/live/218980/albaghdadia-ios/01.m3u8
+#EXTINF:-1,Albaghdadia 2
+http://albaghdadiahls-i.akamaihd.net/hls/live/221008/albaghdadiaIOS2/master.m3u8
+#EXTINF:-1,Alfady TV
+rtmp://stream.truth-voice.net/FadyLive//FadyLive
+#EXTINF:-1,Aljazeera Doc
+http://aljazeera-doc-apple-live.adaptive.level3.net/apple/aljazeera/hq-doc/800kStream.m3u8
+#EXTINF:-1,Aljazeera En
+http://vizrthlsaje-i.akamaihd.net/hls/live/206524/AJEnglish/2873287_iOS/500.m3u8
+#EXTINF:-1,Alrayi
+mms://62.215.216.130/wmtencoder/alrai350.wmv
+#EXTINF:-1,ANB Live
+http://188.247.93.26:1935/live/anb.stream_360p/playlist.m3u8
+#EXTINF:-1,ANN News
+rtmp://ns8.indexforce.com/ann/ann
+#EXTINF:-1,Albadawiyah
+http://streamer11.elementssys.com:8080/albadawiyah-800-hdsx/index.m3u8
+#EXTINF:-1,Beladi TV
+rtmp://192.240.125.26:443/live?twijwZME0VwR0L3c7x2XKpAsnZYxH4f5 playpath=live_beladitv swfUrl=http://vaughnlive.tv/4282571532/swf/VaughnSoftPlayer.swf pageUrl=http://vaughnlive.tv/embed/video/beladitv?viewers=true&watermark=left&autoplay=true
+#EXTINF:-1, MCP
+rtmp://204.77.214.15/mogulus-stream-edge/mcpmusictv playpath=rtmp://212-94.livestream.com/affiliateStream/mcpmusictv/6c69766572657065617465723a72746d703a2f2f3231322d39342e6c69766573747265616d2e636f6d2f6d6f67756c75732f6d63706d7573696374762f6d7573696337616e696e3030353032303135303333312d3139343331È95f343436 <swfUrl>http://cdn.livestream.com/chromelessPlayer/v21/playerapi.swf?autoplay=true&width=350&time=&jsEnabled=false&height=280 pageUrl=http://cdn.livestream.com/embed/McpMusicTV?layout=4&height=280&width=350&autoplay=true
+#EXTINF:-1,Syria
+http://82.137.248.16:1935/Sat/SatLive2/HasBahCa.m3u8
+#EXTINF:-1,Syria
+http://82.137.248.16:1935/Sat/SatLive2/playlist.m3u8
+#EXTINF:-1,Syria Aloula
+http://82.137.248.21:1935/Aloula/AloulaLive3/HasBahCa.m3u8
+#EXTINF:-1,Syria Drama
+http://82.137.248.21:1935/Drama/DramaLive3/HasBahCa.m3u8
+#EXTINF:-1,Syria Nour
+http://82.137.248.21:1935/Nour/NourLive2/HasBahCa.m3u8
+
+#EXTINF:-1,Sama Syria 
+http://sama-tv.net:1935/live/samatv/playlist.m3u8
+#EXTINF:-1,Syria drama
+http://82.137.248.21:1935/Drama/DramaLive1/playlist.m3u8
+#EXTINF:-1,Syria news 
+http://82.137.248.16:1935/Snews/SnewsLive1/gmswf.m3u8
+#EXTINF:-1,Syria TV 
+http://82.137.248.16:1935/Sat/SatLive3/playlist.m3u8
+#EXTINF:-1,Syria
+http://82.137.248.16:1935/Sat/SatLive2/BratuMarian.m3u8
+#EXTINF:-1,Syria Aloula
+http://82.137.248.21:1935/Aloula/AloulaLive3/BratuMarian.m3u8
+#EXTINF:-1,Syria Drama
+http://82.137.248.21:1935/Drama/DramaLive3/BratuMarian.m3u8
+#EXTINF:-1,Syria Nour
+http://82.137.248.21:1935/Nour/NourLive2/BratuMarian.m3u8
+
+#EXTINF:-1,AL HURRA SYRIA
+rtmp://cp51007.live.edgefcs.net/live/Alhurra_Flash@15
+#EXTINF:-1,Syria-Nour alsham
+http://82.137.248.21:1935/Nour/NourLive1/playlist.m3u8
+#EXTINF:-1,Syria aloula
+http://82.137.248.21:1935/Aloula/AloulaLive3/playlist.m3u8
+#EXTINF:-1, Syria Drama	
+http://82.137.248.21:1935/Drama/DramaLive3/playlist.m3u8
+#EXTINF:-1,Talaqie
+rtmp://82.137.248.20/Talaqie/TalaqieLive2
+#EXTINF:-1,Alikhbaria Syria
+rtmp://82.137.248.16/Snews/SnewsLive1
+
+
+#EXTINF:-1,Alriadia_sportx[COLOR red]link_down[/COLOR]
+#
+
+
+#EXTINF:-1,BBC Arabia
+http://bbcwshdlive01-lh.akamaihd.net/i/atv_1@61433/master.m3u8
+
+#EXTINF:-1,Dubai TV
+http://cdnedvrdubaitv.endavomedia.com/smil:dmilivedubaitvhls.smil/BratuMarian.m3u8
+
+#EXTINF:-1,Edhaktv
+http://94.127.209.149:8080/albadawiyah-800-hdsx/playlist.m3u8
+
+
+#EXTINF:-1,KAS
+http://137.135.64.32:1935/kas/kas/gmswf.m3u8
+#EXTINF:-1,KTV 2
+rtmp://91.140.238.7/rtmplive/rtpencoder/ch2.sdp
+#EXTINF:-1,KTV ARABE
+rtmp://91.140.238.7/rtmplive/rtpencoder/ch5.sdp
+#EXTINF:-1,KTV ETRAA
+rtmp://91.140.238.7/rtmplive/rtpencoder/ch4.sdp
+#EXTINF:-1,KTV PLUS
+rtmp://91.140.238.7/rtmplive/rtpencoder/ch6.sdp
+#EXTINF:-1,Kuwait
+rtmp://91.140.238.7/rtmplive/rtpencoder/ch1.sdp
+
+
+#EXTINF:-1,Medine
+http://46.245.160.224/medine/medine/gmswf.m3u8
+#EXTINF:-1,Mekke
+http://46.245.160.224/mekke/mekke/gmswf.m3u8
+
+#EXTINF:-1,Nabaa
+rtmp://31.14.40.238:1935/live/Nabaa
+#EXTINF:-1,Noor Dubai TV
+http://cdnedvrnoordubaitv.endavomedia.com/smil:dmilivenoordubaitvhls.smil/BratuMarian.m3u8
+
+#EXTINF:-1,Quran TV
+rtmp://208.75.224.165:1935/map-alquraan/map-alquraan.stream
+#EXTINF:-1,Quran tv
+http://46.245.160.224/mekke/mekke/gmswf.m3u8
+#EXTINF:-1,Radio Quran Qatar
+rtmp://AgendaStreamer1.qna.org.qa/qrn//qrn
+#EXTINF:-1,KSA Quran Radio
+http://broadcastquran.ism3na.com:8332/;stream.mp3
+#EXTINF:-1,Quran
+http://www.elahmad.com/tv/m3u8/itworkscdn.m3u8?id=quran1
+
+
+
+#EXTINF:-1,Russia Alyaum
+http://odna.octoshape.net/f3f5m2v4/cds/ch3_720p/chunklist.m3u8
+
+#EXTINF:-1,Sama Dubai
+http://cdnedvrsamadubai.endavomedia.com/smil:dmilivesamadubaihls.smil/BratuMarian.m3u8
+
+#EXTINF:-1,Sky news arabia
+http://skynewsl.skynews.cshls.lldns.net/skynews/skynewsl/skynewsl/skynewsl_800.m3u8
+
+
+#EXTINF:-1,Tchad
+rtmp://tchad.streamakaci.com/tchad/tchad.stream
+#EXTINF:-1,Al Forat
+http://alforatlive.nanocdn.com:1935/live/alforat256/BratuMarian.m3u8
+#EXTINF:-1,Al Gharbiya[COLOR red]link_down[/COLOR]
+http://46.165.208.230:1935/samarra/mystream/gmswf.m3u8
+#EXTINF:-1,AlDyar
+http://188.247.93.26:1935/live/aldyar.stream_360p/hassuni.m3u8
+#EXTINF:-1,Iraq music
+http://edge20.magictvbox.com/live/al_qithara_tv/index.m3u8
+#EXTINF:-1,Al-hurra Iraq 
+http://mbnhls-lh.akamaihd.net/i/MBN_1@118619/master.m3u8
+#EXTINF:-1,Iqraatv
+http://fl1.viastreaming.net:1935/iqraatv/livestream/HasBahCa.m3u8
+
+
+
+
+#EXTINF:-1, ===========Visit husham.com=======================
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, ===========Visit Husham.com=======================
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, [COLOR yellow]Please donate to husham.com for more content[/COLOR]
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, [COLOR yellow]Even if its £1[/COLOR]
+http://www.youtube.com/user/hmemar22
+
+
+#EXTINF:-1,Iraqiya
+http://212.7.205.5:1935/Iraqia/live/playlist.m3u8
+
+#EXTINF:-1,AL SHARJAH
+rtmp://livestreaming.itworkscdn.net/smc1live/smc1tv
+
+#EXTINF:-1,DW Arabia (Germany)
+http://www.metafilegenerator.de/DWelle/tv-arabia/ios/master.m3u8
+
+#EXTINF:-1, BAHRAIN SPORTS
+rtmp://alayam.netromedia.net/btv3/btv3
+
+#EXTINF:-1, Dubai Sp 3
+http://cdnehlsdubaisports3.endavomedia.com/smil:dmilivedubaisports3.smil/HasBahCa.m3u8
+
+#EXTINF:-1,Al Hayat 2
+http://media.islamexplained.com:1935/live/ngrp:ahusa.stream_all/HasBahCa.m3u8
+
+#EXTINF:-1,Al Ikhbaria syria
+http://82.137.248.16:1935/Snews/SnewsLive3/HasBahCa.m3u8
+
+#EXTINF:-1,Al Kawthar
+http://live.pgmedia.ir:1935/live-35895787/alkosar-1024.sdp/HasBahCa.m3u8?DVR
+
+#EXTINF:-1,Al Maaref
+http://almaareftv.com:1935/live/1/HasBahCa.m3u8
+
+#EXTINF:-1,Dubai Racing
+http://cdnehlsdubairacing2.endavomedia.com/smil:dmilivedubairacing2.smil/HasBahCa.m3u8
+
+#EXTINF:-1,Dubai TV
+http://cdnedvrdubaitv.endavomedia.com/smil:dmilivedubaitvhls.smil/HasBahCa.m3u8
+
+#EXTINF:-1,Funoon TV
+http://wpc.C56B.edgecastcdn.net/hls-live/20C56B/default/ThompsanECWTV/tsecwatanfunoonmed.m3u8
+
+
+#EXTINF:-1,Noor Dubai TV
+http://cdnedvrnoordubaitv.endavomedia.com/smil:dmilivenoordubaitvhls.smil/HasBahCa.m3u8
+
+#EXTINF:-1,Sama Dubai
+http://cdnedvrsamadubai.endavomedia.com/smil:dmilivesamadubaihls.smil/HasBahCa.m3u8
+
+
+
+#EXTINF:-1,Baghdad tv
+http://streamer1.hamuraabi.com:1935/baghdad/live/HasBahCa.m3u8
+
+#EXTINF:-1, QURAN TV ksa
+http://46.245.160.224/mekke/mekke/chunklist_w581447799.m3u8
+#EXTINF:-1,Dubai
+http://cdnedvrdubaitv.endavomedia.com/smil:dmilivedubaitvhls.smil/playlist.m3u8
+
+#EXTINF:-1,Noor Dubai
+http://cdnedvrnoordubaitv.endavomedia.com/smil:dmilivenoordubaitvhls.smil/playlist.m3u8
+
+#EXTINF:-1,Alwatan Plus
+http://wpc.C56B.edgecastcdn.net/hls-live/20C56B/default/ThompsanECWTV/tsecwatantvplushigh.m3u8
+
+#EXTINF:-1,FATAFIT
+http://212.179.77.42/live/livestream3/gmswf.m3u8
+
+#EXTINF:-1,Jordan
+rtmp://64.251.14.168/jorlive/jrtv
+
+#EXTINF:-1,AL Sharqiya
+rtmp://ns8.indexforce.com/alsharqiyalive/mystream
+#EXTINF:-1,AGHANI Tv
+http://66.135.32.50/aghanitv/aghanitv/chunklist_w775380517.m3u8
+
+#EXTINF:-1,Maannews
+http://vstream2.hadara.ps:1935/maan/maan_1/gmswf.m3u8
+#EXTINF:-1,Rouge
+http://rtmp.infomaniak.ch/livecast/rougetv/playlist.m3u8
+#EXTINF:-1,SAFA
+http://50.7.131.42:1935/safa/smil:safa-smil.smil/chunklist_w1889871104_b632768.m3u8
+
+#EXTINF:-1,Alasr
+http://xtvalasrx.api.channel.livestream.com/3.0/playlist.m3u8
+#EXTINF:-1 , TRT Arabic |
+http://trtcanlitv-lh.akamaihd.net/i/TRTARAPCA_1@181945/master.m3u8
+#EXTINF:-1,Echorouk (Algeria)
+http://live.echoroukonline.com/live/EchoroukTV/chunklist.m3u8
+#EXTINF:-1,Royatv
+http://212.35.75.130/3330/HasBahCa.m3u8?email=tac%40umniah.com&password=2acc51f15bbba0a9ad4bab6da0ff0c81
+
+#EXTINF:-1,FRANCE 24 Arabic
+http://vipwowza.yacast.net/f24_hlslive_ar/smil:iphone.fr24ar.smil/playlist.m3u8
+#EXTINF:-1,FRANCE 24 English
+http://vipwowza.yacast.net/f24_hlslive_en/smil:iphone.fr24en.smil/playlist.m3u8
+
+
+#EXTINF:-1,Alwatan Ghanawi
+http://wpc.C56B.edgecastcdn.net/hls-live/20C56B/default/ThompsanECWTV/tsecwatanghanawihigh.m3u8
+
+#EXTINF:-1,Alwatan (Kuwait)
+http://alwatan_hls-lh.akamaihd.net/i/alwatan_ar@91111/master.m3u8
+
+#EXTINF:-1,Speda (Kurdistan)
+rtmp://sepidehlive.nanocdn.com:1935/live/sepideh256
+
+ 
+#EXTINF:-1 , Aljazeera
+http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/aljazeera_ar/ls_satlink/b_264.m3u8
+#EXTINF:-1,ALJAZERRA En
+http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/aljazeera_en/ls_satlink/b_264.m3u8
+
+#EXTINF:-1, Al Jazeera Kids
+http://bcoveliveios-i.akamaihd.net/hls/live/206572/2014288370001/playlist.m3u8?b?b*t$
+
+#EXTINF:-1, Tolo TV / Afghan Play
+rtmp://media.mohabat.tv/live_transcoder/_definst_/mp4:mohabat.stream_480?b?b*t$
+
+#EXTINF:-1, Al-hurra Iraq
+http://mbnhls-lh.akamaihd.net/i/MBN_1@118619/master.m3u8
+
+#EXTINF:-1,Baghdad
+http://streamer1.hamuraabi.com:1935/baghdad/live/playlist.m3u8
+
+
+#EXTINF:-1,MED livestation
+http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/aljazeera_ar/ls_satlink/b_528.m3u8
+
+#EXTINF:-1,Aljazeera
+http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/aljazeera_ar/ls_satlink/b_828.m3u8
+
+#EXTINF:-1,Aljazeera
+rtmp://aljazeeraflashlivefs.fplive.net/aljazeeraflashlive-live/aljazeera_ara_low
+
+#EXTINF:-1,AKJAZEERA
+rtmp://aljazeeraflashlivefs.fplive.net/aljazeeraflashlive-live/aljazeera_ara_med
+
+#EXTINF:-1,ALJAZEERA
+rtmp://aljazeeraflashlivefs.fplive.net/aljazeeraflashlive-live/aljazeera_ara_high
+
+
+#EXTINF:-1,ALJAZERRA En
+http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/aljazeera_en/ls_satlink/b_528.m3u8
+
+#EXTINF:-1,ALJAZERRA En
+http://wpc.c1a9.edgecastcdn.net/hls-live/20C1A9/aljazeera_en/ls_satlink/b_828.m3u8
+
+#EXTINF:-1,BAHRIN
+rtmp://alayam.netromedia.net/btv2 playpath=btv2 swfUrl=http://player.netromedia.com/flowplayer.commercial-3.2.18.swf pageUrl=http://player.netromedia.com/?ID=4d0292f1-e996-4dff-bdcd-01bf49aea468&iframe=true&autoPlay=true&scaling=scale
+
+#EXTINF:-1,Echorouk Tv (??????
+http://live.echoroukonline.com/live/EchoroukTV/playlist.m3u8
+
+
+#EXTINF:-1,Al Forat
+http://alforatlive.nanocdn.com:1935/live/alforat256/HasBahCa.m3u8
+
+#EXTINF:-1,LBC Europe (Lebanon)
+rtmp://livestreaming.itworkscdn.net/lbclive/lbc_1 playpath=lbc_1 swfUrl=http://www.lbcgroup.tv/livemedia4/jwplayer.flash.swf live=1 pageUrl=http://www.lbcgroup.tv/watch-lbci-live
+
+#EXTINF:-1,Hawacom[COLOR red]link_down[/COLOR]
+#
+
+
+
+#EXTINF:-1, ===========Visit Husham.com=======================
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, ===========Visit Husham.com=======================
+http://www.youtube.com/user/hmemar22
+
+
+#EXTINF:-1,i24 News Arabia
+http://bcoveliveios-i.akamaihd.net/hls/live/215102/master_arabic/391/master.m3u8
+#EXTINF:-1,Iqraatv
+http://fl1.viastreaming.net:1935/iqraatv/livestream/BratuMarian.m3u8
+
+
+#EXTINF:-1, ===========Arabic Films=======================
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, ===========Arabic Films =======================
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, [COLOR yellow]Please donate to husham.com for more content[/COLOR]
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, [COLOR yellow]Even if its £1[/COLOR]
+http://www.youtube.com/user/hmemar22
+#EXTINF:-1, ???? Djinn ???????? ????? ?????? ???? ??????? 2014 ????
+http://flv.alarab.net:8080//flv/85194.flv?start=0
+
+#EXTINF:-1, ??? ????? ???? ????? ????? - ?????? ???? ??????? 2015
+http://flv.alarab.net:8080//flv/84844.flv?start=0
+#EXTINF:-1, ???? ??? ????? ???? ????? ????? - ????? ????? ? ????? ??????? 2015
+http://flv.alarab.net:8080//flv/84843.flv?start=0
+#EXTINF:-1, ???? ??? ????? ????? ???? ts cam ????? ????? ??? ???? 2015
+http://flv.alarab.net:8080//flv/84681.flv?start=0
+#EXTINF:-1, ???? ?? ??? ????? ???? ????? ts cam ????? ????? ??? ???? 2015
+http://flv.alarab.net:8080//flv/84679.flv?start=0
+#EXTINF:-1, ????? ???????? ??? 2015
+http://flv.alarab.net:8080//flv/84551.flv?start=0
+
+#EXTINF:-1,???? ????? ????? ???? ??? ???? 2015
+http://flv.alarab.net:8080//flv/84548.flv?start=0
+
+#EXTINF:-1, ?????? ??????? ?????? ??? ???? 2015
+http://flv.alarab.net:8080//flv/84539.flv?start=0
+
+#EXTINF:-1, ???? ?????? ???? ?????? ??? ???? 2015
+http://flv.alarab.net:8080//flv/84488.flv?start=0
+
+#EXTINF:-1, ???? ???? ????? ????? ?????? ??? ???? 2015
+http://flv.alarab.net:8080//flv/84208.flv?start=0
+
+#EXTINF:-1, ????_??????_???????_????_????_2015
+http://flv.alarab.net:8080//flv/84197.flv?start=0
+
+#EXTINF:-1, ????_????_????_??????_???_2015
+http://flv.alarab.net:8080//flv/84088.flv?start=0
+
+#EXTINF:-1, ????_????????_the_festival_2014
+http://flv.alarab.net:8080//flv/83854.flv?start=0
+
+#EXTINF:-1, ?? ??? ??? ??? - From A to B ???? ???? ???? ??????? ????? ????? ?????? ??????? ????? ????? 2015
+http://flv.alarab.net:8080//flv/83809.flv?start=0
+
+
+#EXTINF:-1, ????_???????_????_????_????_2015
+http://flv.alarab.net:8080//flv/83710.flv?start=0
+
+
+#EXTINF:-1, ????_????????_????_2013_?????_
+http://flv.alarab.net:8080//flv/83685.flv?start=0
+
+#EXTINF:-1, _????_???_?????_Omar_2014
+http://flv.alarab.net:8080//flv/83554.flv?start=0
+
+#EXTINF:-1, ?????_??????_????_????_??????_2014
+http://flv.alarab.net:8080//flv/83334.flv?start=0
+
+#EXTINF:-1, _?????_????_????_????_??????_2014
+http://flv.alarab.net:8080//flv/83198.flv?start=0
+
+#EXTINF:-1, _????_HIV_???_??_??_
+http://flv.alarab.net:8080//flv/83196.flv?start=0
+
+#EXTINF:-1, -_????_??????_????_????_2014
+http://flv.alarab.net:8080//flv/83155.flv?start=0
+
+#EXTINF:-1, _????_????_?????_??????_???????_2014
+http://flv.alarab.net:8080//flv/83056.flv?start=0
+
+#EXTINF:-1, ????? ???
+http://cdn.playwire.com/15448/video-20140808-1202144.mp4
+
+#EXTINF:-1, ????? ???
+http://flv.alarab.net:8080//flv/80106.flv?start=0
+
+
+#EXTINF:-1,flv 3oche_elbolbol
+http://flv.alarab.net:8080//flv/81232.flv
+#EXTINF:-1,flv 5otat_jimi
+http://flv.alarab.net:8080//flv/74722.flv
+#EXTINF:-1,flv 7alawat_rou7
+http://flv.alarab.net:8080//flv/80106.flv
+#EXTINF:-1,flv 7amati_bit7ibini
+http://flv.alarab.net:8080//flv/83334.flv
+#EXTINF:-1,flv 7olm_omr
+http://flv.alarab.net:8080//flv/76547.flv
+#EXTINF:-1,flv achita_lifat
+http://flv.alarab.net:8080//flv/75166.flv
+#EXTINF:-1,flv al_9achach
+http://flv.alarab.net:8080//flv/83155.flv
+#EXTINF:-1,flv al7ab_al3alamia_athalitha
+http://flv.alarab.net:8080//flv/80272.flv
+#EXTINF:-1,flv alharibatan
+http://flv.alarab.net:8080//flv/76509.flv
+#EXTINF:-1,flv aljazeera2
+http://flv.alarab.net:8080//flv/81800.flv
+#EXTINF:-1,flv almo3dia
+http://flv.alarab.net:8080//flv/82374.flv
+#EXTINF:-1,flv amwaj_9assira
+http://flv.alarab.net:8080//flv/79349.flv
+#EXTINF:-1,flv atarik_adairi
+http://flv.alarab.net:8080//flv/81569.flv
+#EXTINF:-1,flv bibi
+http://flv.alarab.net:8080//flv/76517.flv
+#EXTINF:-1,flv captin_hima
+http://flv.alarab.net:8080//flv/81153.flv
+#EXTINF:-1,flv elphil_ alazra9
+http://flv.alarab.net:8080//flv/80344.flv
+#EXTINF:-1,flv hojoum_montasaf_alil
+http://flv.alarab.net:8080//flv/81251.flv
+#EXTINF:-1,flv houjoum_montasaf_alil
+http://flv.alarab.net:8080//flv/76585.flv
+#EXTINF:-1,flv jawazat_miry
+http://flv.alarab.net:8080//flv/80472.flv
+#EXTINF:-1,flv kalam_jarayad
+http://flv.alarab.net:8080//flv/74953.flv
+#EXTINF:-1,flv lamoa5da
+http://flv.alarab.net:8080//flv/81304.flv
+#EXTINF:-1,flv made_in_egypt
+http://flv.alarab.net:8080//flv/79970.flv
+#EXTINF:-1,flv marati_wa_zawjati
+http://flv.alarab.net:8080//flv/80578.flv
+#EXTINF:-1,flv morjan_ahmed_morjan
+http://flv.alarab.net:8080//flv/81372.flv
+#EXTINF:-1,flv mot3ib_wa_chadia
+http://flv.alarab.net:8080//flv/74720.flv
+#EXTINF:-1,flv nazariat_3amiti
+http://flv.alarab.net:8080//flv/83198.flv
+#EXTINF:-1,flv salam_abou_o5to
+http://flv.alarab.net:8080//flv/80018.flv
+#EXTINF:-1,flv taxi_albalad_lebanon
+http://flv.alarab.net:8080//flv/76253.flv
+#EXTINF:-1,flv THE_DEALER
+http://flv.alarab.net:8080//flv/80603.flv
+#EXTINF:-1,flv villa69
+http://flv.alarab.net:8080//flv/79937.flv
